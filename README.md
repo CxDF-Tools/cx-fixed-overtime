@@ -1,4 +1,4 @@
-# Cx-Reports: fixed vulnerabilities over time
+# cx-fixed-overtime
 
 `cx-fixed-overtime.py` exports the number of fixed vulnerabilities per day, for each Checkmarx One project, to a CSV file.
 
