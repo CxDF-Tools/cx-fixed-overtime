@@ -1,0 +1,16 @@
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated reports
+*.csv
+
+# macOS / editor
+.DS_Store
+.vscode/
